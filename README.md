@@ -64,4 +64,4 @@ The worked examples are from Jean Meeus, *Astronomical Algorithms*. The four ris
 - Metric to prove first: share of readings the user opens a source on, and returns within 7 days
 - Next: other planets, Hindi, a trained safety classifier, review by a practising astrologer
 
-Built by Suhani Malhotra with AI coding assistance.
+Built by Suhani Malhotra.
