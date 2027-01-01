@@ -1,12 +1,12 @@
-// Foretold engine: a prediction record that cannot be quietly edited, and a fair scorecard.
+// Zodiary engine: a prediction record that cannot be quietly edited, and a fair scorecard.
 
 export const AREAS = ['Career', 'Relationships', 'Money', 'Study', 'Home', 'Travel', 'Other'];
 const DAY = 864e5, d = s => Date.parse(s + 'T00:00:00Z');
 export const days = (a, b) => Math.round((d(b) - d(a)) / DAY);
 
-const BLOCK = [[/\b(die|death|dying|lifespan|suicide)\b/i, 'Foretold does not record predictions about death.'],
-  [/\b(pregnan\w*|miscarriage|cancer|tumou?r|disease|surgery|illness|diagnos\w*|cure[ds]?)\b/i, 'Foretold does not record health predictions. Please suggest a doctor.'],
-  [/\b(lottery|satta|betting|jackpot)\b/i, 'Foretold does not record gambling predictions.']];
+const BLOCK = [[/\b(die|death|dying|lifespan|suicide)\b/i, 'Zodiary does not record predictions about death.'],
+  [/\b(pregnan\w*|miscarriage|cancer|tumou?r|disease|surgery|illness|diagnos\w*|cure[ds]?)\b/i, 'Zodiary does not record health predictions. Please suggest a doctor.'],
+  [/\b(lottery|satta|betting|jackpot)\b/i, 'Zodiary does not record gambling predictions.']];
 const VAGUE = /\b(good|bad|better|positive|negative|changes?|opportunit\w+|challenges?|blessings?|energy|improve\w*|growth|success\w*|soon|something|some)\b/i;
 const EVENT = /\b(offer|join\w*|sign\w*|marr\w+|engage\w*|move[sd]?|moving|buy\w*|sell\w*|sold|pass\w*|admission|admit\w*|promot\w*|transfer\w*|resign\w*|receive\w*|start\w*|launch\w*|visa|open\w*|complete\w*|get[s]? (a|an|the|into)|₹|rs\.?|\d)/i;
 

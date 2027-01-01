@@ -1,12 +1,12 @@
-# Foretold
+# Zodiary
 
 A prediction record that astrologers can stand behind.
 
-**Try it:** https://suhani2808.github.io/foretold/
+**Try it:** https://suhani2808.github.io/zodiary/
 
 **Status:** working prototype, no users yet. The sample clients are invented.
 
-![Foretold](docs/screen.png)
+![Zodiary](docs/screen.png)
 
 ## The problem
 Clients remember the hits and forget the misses, so an honest astrologer has no way to stand out. Astrology apps sell readings. None that I found keeps a fair record of what was said and what happened.
@@ -21,6 +21,14 @@ Clients remember the hits and forget the misses, so an honest astrologer has no 
 
 ## How it works
 Entries form a SHA-256 hash chain. The score compares the Brier score of the astrologer's confidence with the Brier score of the ordinary odds. The Moon position uses a shortened Meeus series and is within 0.02° of his published example.
+
+## Product thinking
+| | |
+|---|---|
+| User | An astrologer who wants to be trusted |
+| Decision | No predictions about death, health or gambling, and no verdict before 20 results |
+| Left out | Daily horoscopes. Many apps already sell them |
+| Success | Predictions that get a client's answer |
 
 ## Limits
 - The seal shows if an entry was edited. It can't stop someone replacing the whole record, which would need an outside timestamp
