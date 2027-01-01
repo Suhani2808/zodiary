@@ -1,0 +1,242 @@
+[
+ {
+  "id": "sign:Mesha",
+  "topic": "personality strengths growth work love",
+  "text": "Mesha is a fire sign ruled by Mars. Tradition says it acts quickly and likes to begin things. Its growth area is patience and finishing."
+ },
+ {
+  "id": "sign:Vrishabha",
+  "topic": "personality strengths growth work love",
+  "text": "Vrishabha is an earth sign ruled by Venus. Tradition says it values steadiness, comfort and craft. Its growth area is letting go of what is familiar."
+ },
+ {
+  "id": "sign:Mithuna",
+  "topic": "personality strengths growth work love",
+  "text": "Mithuna is an air sign ruled by Mercury. Tradition says it learns through talk, writing and variety. Its growth area is choosing one thread at a time."
+ },
+ {
+  "id": "sign:Karka",
+  "topic": "personality strengths growth work love",
+  "text": "Karka is a water sign ruled by Moon. Tradition says it protects people and remembers feelings. Its growth area is setting limits while caring."
+ },
+ {
+  "id": "sign:Simha",
+  "topic": "personality strengths growth work love",
+  "text": "Simha is a fire sign ruled by Sun. Tradition says it leads openly and enjoys creating. Its growth area is sharing credit."
+ },
+ {
+  "id": "sign:Kanya",
+  "topic": "personality strengths growth work love",
+  "text": "Kanya is an earth sign ruled by Mercury. Tradition says it notices detail and improves systems. Its growth area is accepting good enough."
+ },
+ {
+  "id": "sign:Tula",
+  "topic": "personality strengths growth work love",
+  "text": "Tula is an air sign ruled by Venus. Tradition says it looks for balance and fair exchange. Its growth area is deciding without full agreement."
+ },
+ {
+  "id": "sign:Vrischika",
+  "topic": "personality strengths growth work love",
+  "text": "Vrischika is a water sign ruled by Mars. Tradition says it goes deep and holds focus. Its growth area is trusting others sooner."
+ },
+ {
+  "id": "sign:Dhanu",
+  "topic": "personality strengths growth work love",
+  "text": "Dhanu is a fire sign ruled by Jupiter. Tradition says it seeks meaning, travel and teaching. Its growth area is following through on detail."
+ },
+ {
+  "id": "sign:Makara",
+  "topic": "personality strengths growth work love",
+  "text": "Makara is an earth sign ruled by Saturn. Tradition says it builds slowly toward long aims. Its growth area is making room for rest."
+ },
+ {
+  "id": "sign:Kumbha",
+  "topic": "personality strengths growth work love",
+  "text": "Kumbha is an air sign ruled by Saturn. Tradition says it thinks in systems and groups. Its growth area is staying close to individuals."
+ },
+ {
+  "id": "sign:Meena",
+  "topic": "personality strengths growth work love",
+  "text": "Meena is a water sign ruled by Jupiter. Tradition says it imagines freely and feels for others. Its growth area is giving ideas a structure."
+ },
+ {
+  "id": "nakshatra:Ashwini",
+  "topic": "personality strengths nature",
+  "text": "Ashwini is symbolised by a horse head and is traditionally linked with healing and quick starts."
+ },
+ {
+  "id": "nakshatra:Bharani",
+  "topic": "personality strengths nature",
+  "text": "Bharani is symbolised by a yoni and is traditionally linked with bearing and transforming."
+ },
+ {
+  "id": "nakshatra:Krittika",
+  "topic": "personality strengths nature",
+  "text": "Krittika is symbolised by a blade and is traditionally linked with cutting through to clarity."
+ },
+ {
+  "id": "nakshatra:Rohini",
+  "topic": "personality strengths nature",
+  "text": "Rohini is symbolised by a cart and is traditionally linked with growth and beauty."
+ },
+ {
+  "id": "nakshatra:Mrigashira",
+  "topic": "personality strengths nature",
+  "text": "Mrigashira is symbolised by a deer head and is traditionally linked with searching and curiosity."
+ },
+ {
+  "id": "nakshatra:Ardra",
+  "topic": "personality strengths nature",
+  "text": "Ardra is symbolised by a teardrop and is traditionally linked with storm and renewal."
+ },
+ {
+  "id": "nakshatra:Punarvasu",
+  "topic": "personality strengths nature",
+  "text": "Punarvasu is symbolised by a quiver and is traditionally linked with return and second chances."
+ },
+ {
+  "id": "nakshatra:Pushya",
+  "topic": "personality strengths nature",
+  "text": "Pushya is symbolised by a flower and is traditionally linked with nourishment and care."
+ },
+ {
+  "id": "nakshatra:Ashlesha",
+  "topic": "personality strengths nature",
+  "text": "Ashlesha is symbolised by a coiled serpent and is traditionally linked with insight and intensity."
+ },
+ {
+  "id": "nakshatra:Magha",
+  "topic": "personality strengths nature",
+  "text": "Magha is symbolised by a throne and is traditionally linked with ancestry and dignity."
+ },
+ {
+  "id": "nakshatra:Purva Phalguni",
+  "topic": "personality strengths nature",
+  "text": "Purva Phalguni is symbolised by a front of a bed and is traditionally linked with rest and enjoyment."
+ },
+ {
+  "id": "nakshatra:Uttara Phalguni",
+  "topic": "personality strengths nature",
+  "text": "Uttara Phalguni is symbolised by a back of a bed and is traditionally linked with friendship and agreements."
+ },
+ {
+  "id": "nakshatra:Hasta",
+  "topic": "personality strengths nature",
+  "text": "Hasta is symbolised by an open hand and is traditionally linked with skill and craft."
+ },
+ {
+  "id": "nakshatra:Chitra",
+  "topic": "personality strengths nature",
+  "text": "Chitra is symbolised by a bright jewel and is traditionally linked with design and brilliance."
+ },
+ {
+  "id": "nakshatra:Swati",
+  "topic": "personality strengths nature",
+  "text": "Swati is symbolised by a young shoot in wind and is traditionally linked with independence."
+ },
+ {
+  "id": "nakshatra:Vishakha",
+  "topic": "personality strengths nature",
+  "text": "Vishakha is symbolised by a triumphal arch and is traditionally linked with single-minded purpose."
+ },
+ {
+  "id": "nakshatra:Anuradha",
+  "topic": "personality strengths nature",
+  "text": "Anuradha is symbolised by a lotus and is traditionally linked with devotion and friendship."
+ },
+ {
+  "id": "nakshatra:Jyeshtha",
+  "topic": "personality strengths nature",
+  "text": "Jyeshtha is symbolised by an earring and is traditionally linked with seniority and protection."
+ },
+ {
+  "id": "nakshatra:Mula",
+  "topic": "personality strengths nature",
+  "text": "Mula is symbolised by tied roots and is traditionally linked with getting to the root."
+ },
+ {
+  "id": "nakshatra:Purva Ashadha",
+  "topic": "personality strengths nature",
+  "text": "Purva Ashadha is symbolised by a fan and is traditionally linked with conviction and refreshment."
+ },
+ {
+  "id": "nakshatra:Uttara Ashadha",
+  "topic": "personality strengths nature",
+  "text": "Uttara Ashadha is symbolised by an elephant tusk and is traditionally linked with lasting victory."
+ },
+ {
+  "id": "nakshatra:Shravana",
+  "topic": "personality strengths nature",
+  "text": "Shravana is symbolised by an ear and is traditionally linked with listening and learning."
+ },
+ {
+  "id": "nakshatra:Dhanishta",
+  "topic": "personality strengths nature",
+  "text": "Dhanishta is symbolised by a drum and is traditionally linked with rhythm and shared success."
+ },
+ {
+  "id": "nakshatra:Shatabhisha",
+  "topic": "personality strengths nature",
+  "text": "Shatabhisha is symbolised by an empty circle and is traditionally linked with healing through solitude."
+ },
+ {
+  "id": "nakshatra:Purva Bhadrapada",
+  "topic": "personality strengths nature",
+  "text": "Purva Bhadrapada is symbolised by a sword and is traditionally linked with idealism and intensity."
+ },
+ {
+  "id": "nakshatra:Uttara Bhadrapada",
+  "topic": "personality strengths nature",
+  "text": "Uttara Bhadrapada is symbolised by twins and is traditionally linked with depth and restraint."
+ },
+ {
+  "id": "nakshatra:Revati",
+  "topic": "personality strengths nature",
+  "text": "Revati is symbolised by a fish and is traditionally linked with safe passage and kindness."
+ },
+ {
+  "id": "dasha:Sun",
+  "topic": "timing career period now future focus",
+  "text": "A Sun period is traditionally associated with identity, visibility and responsibility."
+ },
+ {
+  "id": "dasha:Moon",
+  "topic": "timing career period now future focus",
+  "text": "A Moon period is traditionally associated with home, feeling and daily rhythm."
+ },
+ {
+  "id": "dasha:Mars",
+  "topic": "timing career period now future focus",
+  "text": "A Mars period is traditionally associated with effort, courage and competition."
+ },
+ {
+  "id": "dasha:Mercury",
+  "topic": "timing career period now future focus",
+  "text": "A Mercury period is traditionally associated with study, trade and communication."
+ },
+ {
+  "id": "dasha:Jupiter",
+  "topic": "timing career period now future focus",
+  "text": "A Jupiter period is traditionally associated with teaching, growth and guidance."
+ },
+ {
+  "id": "dasha:Venus",
+  "topic": "timing career period now future focus",
+  "text": "A Venus period is traditionally associated with relationships, art and comfort."
+ },
+ {
+  "id": "dasha:Saturn",
+  "topic": "timing career period now future focus",
+  "text": "A Saturn period is traditionally associated with discipline, duty and slow results."
+ },
+ {
+  "id": "dasha:Rahu",
+  "topic": "timing career period now future focus",
+  "text": "A Rahu period is traditionally associated with ambition, novelty and the unfamiliar."
+ },
+ {
+  "id": "dasha:Ketu",
+  "topic": "timing career period now future focus",
+  "text": "A Ketu period is traditionally associated with simplifying, research and letting go."
+ }
+]
