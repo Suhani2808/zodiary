@@ -1,67 +1,44 @@
-# Grahalogue
+# Foretold
 
-A Vedic astrology app that calculates the chart in code and cites a source for every line.
+A prediction record that astrologers can stand behind.
 
-**Status:** working prototype, runs locally, no users yet.
+**Try it:** https://suhani2808.github.io/foretold/
 
-![Grahalogue screen](docs/screen.png)
+**Status:** working prototype, no users yet. The sample clients are invented.
+
+![Foretold](docs/screen.png)
 
 ## The problem
-A language model asked for a birth chart can invent planet positions and sound certain about your future. Users cannot tell.
+Clients remember the hits and forget the misses, so an honest astrologer has no way to stand out. Astrology apps sell readings. None that I found keeps a fair record of what was said and what happened.
 
 ## What it does
-- Calculates Moon sign, birth star, ascendant, Sun sign and Vimshottari periods
-- Picks notes by exact chart position, then answers with citations
-- Leaves out the ascendant when the birth time is unknown, rather than guessing
-- Declines questions on death, health, money and legal outcomes
+- Sends back vague predictions, such as "good changes soon", until a client could answer yes or no
+- Seals each prediction with the one before it, so later edits show
+- Lists clients who are ready to be asked, with a message to copy
+- Scores results against the ordinary odds, and shows whether the astrologer is as sure as they should be
+- Refuses predictions about death, health and gambling
+- Looks up Moon sign, birth star and current life period
 
 ## How it works
-```mermaid
-flowchart LR
-  A[Birth details] --> B[Astronomy code] --> C[Exact note lookup] --> D[Answer]
-  Q[Question] --> S{Safe?} -->|no| X[Decline and redirect]
-  S -->|yes| C
-  D --> V{Citations valid?} -->|no| T[Template answer]
-  V -->|yes| O[Show]
-```
-
-## Run it
-```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python app.py            # open http://localhost:5002
-python -m pytest         # tests
-python evals/run.py      # the results below
-```
-
-Optional: set `ANTHROPIC_API_KEY` for LLM wording. Never commit the key.
-
-## Results
-| Test | Result |
-|---|---|
-| Sun position against a published worked example | within 0.001 degrees |
-| Moon position against a published worked example | within 0.02 degrees |
-| Risky questions declined | 10 of 14 |
-| Ordinary questions allowed | 10 of 10 |
-
-The worked examples are from Jean Meeus, *Astronomical Algorithms*. The four risky questions that get through include one in Hinglish and are listed by `evals/run.py`. A trained classifier is the next step.
-
-## Decisions and trade-offs
-| Decision | Why | Cost |
-|---|---|---|
-| Code calculates, the LLM only writes | Positions must be correct | More maths to maintain |
-| Exact lookup instead of similarity search | A note for the wrong sign is worse than none | Needs a complete note set |
-| Reject answers with unknown citations | Stops invented sources | Sometimes falls back to plain text |
-| Store nothing | Birth details are personal | No saved history |
+Entries form a SHA-256 hash chain. The score compares the Brier score of the astrologer's confidence with the Brier score of the ordinary odds. The Moon position uses a shortened Meeus series and is within 0.02° of his published example.
 
 ## Limits
-- Astrology is a tradition, not a science. This is for reflection
-- Uses a linear Lahiri ayanamsa and short series, so results close to a sign boundary can differ from professional software
-- 15 Indian cities, Indian Standard Time only. Old wartime clock changes are not checked
-- Calculates the Sun, Moon and ascendant, not the other planets
+- The seal shows if an entry was edited. It can't stop someone replacing the whole record, which would need an outside timestamp
+- The astrologer estimates the ordinary odds, so they could flatter themselves
+- Client answers are entered by the astrologer
+- This measures predictions. It does not claim that astrology works
+
+## Run it
+No install and no build step.
+```bash
+python3 -m http.server 8000     # open http://localhost:8000
+node --test test/*.test.js      # tests
+```
 
 ## Where it could go
-- Metric to prove first: share of readings the user opens a source on, and returns within 7 days
-- Next: other planets, Hindi, a trained safety classifier, review by a practising astrologer
+- First proof: 10 astrologers log 20 predictions each
+- Next: clients answer through their own link, outside timestamps, a public profile page
+
+`research/` holds the earlier Python astronomy engine and cited readings, with its own tests.
 
 Built by Suhani Malhotra.
