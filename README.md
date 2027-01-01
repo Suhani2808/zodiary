@@ -28,15 +28,15 @@ Entries form a SHA-256 hash chain. The score compares the Brier score of the ast
 ## The bot and its proof
 Clients ask about the astrologer's services. The astrologer asks a short business guide. It finds the right passage (BM25 search, word families, spelling tolerance), answers in that passage's own words and names it. When nothing fits, it says "I don't know". Meaning search (MiniLM embeddings, 23 MB, runs in the visitor's browser) is an optional button.
 
-I wrote the test questions after the bot was finished and did not tune on them. With word search alone:
+I wrote the test questions after the bot was finished and did not tune on them.
 
-| Test | Result |
-|---|---|
-| Found the right answer | 8 of 17 |
-| Said "I don't know" to trick questions | 7 of 7 |
-| Answered from the wrong source | 1 |
+| Test | Word search | With meaning search |
+|---|---|---|
+| Found the right answer | 8 of 17 | 10 of 17 |
+| Said "I don't know" to trick questions | 7 of 7 | 7 of 7 |
+| Answered from the wrong source | 1 | 2 |
 
-It refuses well and misses questions worded very differently from the source. [Run the test yourself](https://suhani2808.github.io/portfolio/bot/lab/).
+Meaning search finds more, and it is also wrong more often. So it is off by default. [Run the test yourself](https://suhani2808.github.io/portfolio/bot/lab/).
 
 ## Business in India
 - **Who pays:** independent astrologers starting out
